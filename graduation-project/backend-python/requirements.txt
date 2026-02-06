@@ -1,0 +1,28 @@
+# ================= FastAPI 后端 =================
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# ================= OCR（稳定） =================
+paddlepaddle==2.6.2
+paddleocr==2.7.0
+
+# ================= LLM 推理 =================
+transformers==4.37.2
+torch==2.1.2
+accelerate==0.25.0
+safetensors==0.4.1
+sentencepiece==0.1.99
+tiktoken==0.5.2
+einops==0.8.0
+transformers-stream-generator==0.0.5
+# ================= 基础库 =================
+numpy==1.26.4
+pillow==10.2.0
+opencv-python-headless==4.8.1.78  # 注意：4.11.x 与 PaddleOCR 不兼容
+
+# ================= 工程辅助 =================
+python-dotenv==1.0.0
+loguru==0.7.2
+httpx==0.27.2
